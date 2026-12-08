@@ -8,7 +8,7 @@ require (
 	go.opentelemetry.io/otel/exporters/stdout/stdouttrace v1.48.0
 	go.opentelemetry.io/otel/sdk v1.48.0
 	google.golang.org/adk/v2 v2.9.0
-	google.golang.org/genai v1.80.0
+	google.golang.org/genai v1.81.0
 )
 
 require (
